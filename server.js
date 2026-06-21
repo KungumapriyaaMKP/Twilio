@@ -3,8 +3,8 @@ const twilio = require("twilio");
 
 const app = express();
 
-const accountSid = "ACe976ea83dff21f13571e6e37469070d2";
-const authToken = "d214ed562e0598e281bb47f2d4e0cc54";
+const accountSid = "";
+const authToken = "";
 
 const client = twilio(accountSid, authToken);
 
